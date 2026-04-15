@@ -1,0 +1,173 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY */
+body {
+  background: rgb(239, 218, 176)
+}
+
+/* MAIN CONTAINER */
+.board-container {
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: rgb(96, 55, 35);
+}
+
+/* ADD TASK SECTION */
+.add-task {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.add-task input {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.add-task input:focus {
+  border-color: rgb(134, 75, 48);
+  box-shadow: 0 0 5px rgba(118, 181, 230, 0.3);
+}
+
+.add-task button {
+  padding: 10px 16px;
+  border: none;
+  background: rgb(154, 87, 55);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-task button:hover {
+  background: rgb(134, 75, 48);
+}
+
+/* ERROR MESSAGE */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* BOARD */
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+/* COLUMN */
+.column {
+  flex: 1;
+  min-height: 420px;
+  background: rgb(154, 87, 55);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  
+}
+
+/* DROP HIGHLIGHT */
+.column:hover {
+  background: rgb(134, 75, 48);
+}
+
+/* COLUMN TITLE */
+.column h2 {
+  margin-bottom: 15px;
+  color: #f3e0ce;
+  padding-bottom: 10px;
+}
+
+/* TASK CARD */
+.task-card {
+  background: #f3e0ce;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: grab;
+  color: rgb(96, 55, 35);
+  transition: 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  width:450;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* HOVER EFFECT */
+.task-card:hover {
+  background: #ecc7a8;
+}
+
+/* DRAG EFFECT */
+.task-card:active {
+  cursor: grabbing;
+  transform: scale(1.04);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #e53935;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+  color: #b71c1c;
+}
+
+/* RESPONSIVE */
+
+/* TABLET */
+@media (max-width: 768px) {
+  .board {
+    flex-direction: column;
+  }
+
+  .column {
+    width: 100%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 425px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .add-task {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .add-task input {
+    width: 90%;
+  }
+
+  .add-task button {
+    width: 90%;
+  }
+}
